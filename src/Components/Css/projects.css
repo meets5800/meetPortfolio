@@ -1,0 +1,13 @@
+.projectsmain { background-color: rgb(3, 21, 32); min-height: 110vh; color: white; }
+.projects-main { width: 80%; margin: 0 auto; padding: 2% 0 8%; opacity: 0; transition: opacity .6s ease; }
+.projects-main.visiblee { opacity: 1; }
+.projects-title { text-align: center; font: 700 50px sans-serif; }
+.projects-title span { color: skyblue; }
+.projects-intro { max-width: 720px; margin: 18px auto 35px; color: #d4e4ed; text-align: center; }
+.projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.project-card { border: 1px solid #217697; border-radius: 12px; background: rgba(9, 39, 55, .68); padding: 24px; transition: transform .2s ease, border-color .2s ease; }
+.project-card:hover { transform: translateY(-4px); border-color: skyblue; }
+.project-card h2 { font-size: 26px; font-weight: 800; margin: 8px 0 10px; }
+.project-card p { line-height: 1.6; color: #e3edf2; }
+.project-card .project-stack { color: skyblue; font-size: 14px; font-weight: 600; }
+@media (max-width: 640px) { .projects-main { width: 90%; padding-top: 6%; } .projects-title { font-size: 35px; } .projects-grid { grid-template-columns: 1fr; } }

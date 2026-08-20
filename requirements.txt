@@ -1,0 +1,6 @@
+# This project does not use Python dependencies.
+#
+# It is a React/Vite application. Install its dependencies with:
+#   npm ci
+#
+# See package.json and package-lock.json for the complete dependency list.
