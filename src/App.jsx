@@ -1,6 +1,6 @@
 import { useState } from "react";
 import "./App.css";
-import portrait from "./Components/Css/meet.jpg";
+import portrait from "./Components/Css/meet2.png";
 
 const projects = [
   {
